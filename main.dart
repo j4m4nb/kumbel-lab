@@ -161,3 +161,146 @@ import 'dart:io';
 //     print("");
 //   }
 // }
+
+// НОК
+
+// void Check(int a, int b) {
+//   if (1 <= a && a <= 1000000 && 1 <= b && b <= 1000000) {
+//     print(NOK(a, b));
+//   } else {
+//     print("Numbers needs to be between 1 and 1000000!");
+//   }
+// }
+
+// int NOK(int a, int b) {
+//   bool findNOK = true;
+//   int num = 0, a2 = a, b2 = b;
+
+//   if ((a * 2) == b) {
+//     num = b;
+//   } else if ((b * 2) == a) {
+//     num = a;
+//   } else {
+//     if (a > b) {
+//       while (findNOK) {
+//         while (a2 > b2) {
+//           b2 = b2 + b;
+//           if (b2 == a2) {
+//             num = b2;
+//             findNOK = false;
+//           }
+//         }
+//         a2 = a2 + a;
+//       }
+//     } else if (b > a) {
+//       while (findNOK) {
+//         while (b2 > a2) {
+//           a2 = a2 + a;
+//           if (a2 == b2) {
+//             num = a2;
+//             findNOK = false;
+//           }
+//         }
+//         b2 = b2 + b;
+//       }
+//     }
+//   }
+
+//   return num;
+// }
+
+// void main() {
+//   int a = int.parse(stdin.readLineSync()!);
+//   int b = int.parse(stdin.readLineSync()!);
+//   Check(a, b);
+// }
+
+// НОД
+
+// void Check(int a, int b) {
+//   if (1 <= a && a <= 1000000 && 1 <= b && b <= 1000000) {
+//     print(NOD(a, b));
+//   } else {
+//     print("Numbers needs to be between 1 and 1000000!");
+//   }
+// }
+
+// int NOD(int a, int b) {
+//   int num = 0;
+//   if (a > b) {
+//     for (int i = 1; i < b; i++) {
+//       if (a % i == 0 && b % i == 0) {
+//         num = i;
+//       }
+//     }
+//   } else {
+//     for (int i = 1; i < a; i++) {
+//       if (a % i == 0 && b % i == 0) {
+//         num = i;
+//       }
+//     }
+//   }
+//   return num;
+// }
+
+// void main() {
+//   int a = int.parse(stdin.readLineSync()!);
+//   int b = int.parse(stdin.readLineSync()!);
+//   Check(a, b);
+// }
+
+// Евклид
+
+// void Check(double L, double R) {
+//   if (L >= R) {
+//     print("L supposed to be bigger than R");
+//   } else {
+//     if (1 <= L && L <= 1000 && 1 <= R && R <= 1000) {
+//       Evklid(L, R);
+//     } else {
+//       print("Numbers needs to be between 1 and 1000 each!");
+//     }
+//   }
+// }
+
+// void Evklid(double a, double b) {
+//   int steps = 0;
+//   double a1 = a, b1 = b, c = a;
+//   while (b1 != 0) {
+//     c = a1;
+//     a1 = b1;
+//     b1 = c % b1;
+//     steps++;
+//   }
+//   print("Steps: ${steps - 1}");
+//   a1 = a;
+//   b1 = b;
+//   c = a;
+//   stdout.write("a: ");
+//   while (b1 != 0) {
+//     c = a1;
+//     a1 = b1;
+//     b1 = c % b1;
+//     if (b1 != 0) {
+//       stdout.write("$a1 ");
+//     }
+//   }
+//   a1 = a;
+//   b1 = b;
+//   c = a;
+//   stdout.write("\nb: ");
+//   while (b1 != 0) {
+//     c = a1;
+//     a1 = b1;
+//     b1 = c % b1;
+//     if (b1 != 0) {
+//       stdout.write("$b1 ");
+//     }
+//   }
+// }
+
+// void main() {
+//   double a = double.parse(stdin.readLineSync()!);
+//   double b = double.parse(stdin.readLineSync()!);
+//   Check(a, b);
+// }
